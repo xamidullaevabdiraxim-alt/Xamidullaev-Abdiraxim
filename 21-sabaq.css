@@ -1,0 +1,35 @@
+ p{
+          text-decoration-line: overline;
+          text-align: center;
+          background-color: rgb(108, 122, 108);
+          color: aquamarine
+} 
+.info { 
+
+    color: burlywood;
+}
+#text {
+    color: red
+}
+ h1 {
+    text-indent: 1px; 
+    text-align: center;
+    background-color: bisque;
+    color: blueviolet;
+ }
+ .room {
+    background-color: black;
+    color: tomato;
+ }
+ .type {
+    background-color: rgb(43, 13, 13);
+ }
+  h1 { 
+    font-size: 15px;
+     color: brown;
+     background-color: aqua;
+     text-align: center;
+     width: 100px;
+     height: 100px;
+     margin-top: 100px;
+  }
