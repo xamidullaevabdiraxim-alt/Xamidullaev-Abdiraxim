@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Tuymeler</title>
+</head>
+<body style="margin: 0; height: 100vh; display: flex; justify-content: center; align-items: center; 
+             background: linear-gradient(45deg, #1a2a6c, #b21f1f, #fdbb2d); font-family: sans-serif;">
+
+    <!-- Shaffof (Ayna) Div -->
+    <div style="background: rgba(255, 255, 255, 0.15); 
+                backdrop-filter: blur(15px); 
+                -webkit-backdrop-filter: blur(15px); 
+                border: 1px solid rgba(255, 255, 255, 0.3); 
+                border-radius: 40px; 
+                padding: 60px; 
+                width: 600px; 
+                text-align: center; 
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);">
+
+        <h2 style="color: white; margin-bottom: 40px; letter-spacing: 2px;">Tuymelerdi basin</h2>
+
+        <div style="display: flex; justify-content: center; gap: 20px; align-items: center; min-height: 60px;">
+            
+            <!-- 1-Blok -->
+            <div id="area1">
+                <button onclick="handlePress(1)" style="background: darkblue; color: white; border-radius: 50px; width: 130px; height: 45px; border: none; cursor: pointer; font-weight: bold; transition: 0.3s;">
+                    Text 1
+                </button>
+            </div>
+
+            <!-- 2-Blok -->
+            <div id="area2">
+                <button onclick="handlePress(2)" style="background: darkblue; color: white; border-radius: 50px; width: 130px; height: 45px; border: none; cursor: pointer; font-weight: bold; transition: 0.3s;">
+                    text 2
+                </button>
+            </div>
+
+            <!-- 3-Blok -->
+            <div id="area3">
+                <button onclick="handlePress(3)" style="background: darkblue; color: white; border-radius: 50px; width: 130px; height: 45px; border: none; cursor: pointer; font-weight: bold; transition: 0.3s;">
+                    Text 3
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function handlePress(num) {
+            // Dáslep hámme bloktı óziniń baslanǵısh túyme halına qaytaramız
+            for (let i = 1; i <= 3; i++) {
+                document.getElementById('area' + i).innerHTML = 
+                    `<button onclick="handlePress(${i})" style="background: darkblue; color: white; border-radius: 50px; width: 130px; height: 45px; border: none; cursor: pointer; font-weight: bold; transition: 0.3s;">Button ${i}</button>`;
+            }
+
+            // Basılǵan túymeniń ornına tekst shıǵaramız
+            document.getElementById('area' + num).innerHTML = 
+                `<span style="color: white; font-size: 22px; font-weight: bold; width: 130px; display: inline-block;">text${num}</span>`;
+        }
+    </script>
+
+</body>
+</html>
